@@ -1,0 +1,456 @@
+
+.earnings-page {
+  padding: 32px;
+  color: #172b4d;
+}
+
+.earnings-heading,
+.earnings-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.earnings-label {
+  color: #3478e5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.earnings-heading h1 {
+  font-size: 28px;
+  margin: 8px 0;
+}
+
+.earnings-heading p,
+.earnings-table-header p,
+.earning-stat-card p {
+  color: #8795ad;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.add-earning-btn,
+.save-earning-btn {
+  background: #3478e5;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+}
+
+.earning-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.earning-stat-card {
+  background: white;
+  border: 1px solid #e9edf4;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.earning-stat-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+}
+
+.earning-stat-icon.blue {
+  background: #eaf2ff;
+  color: #3478e5;
+}
+
+.earning-stat-icon.green {
+  background: #e5f8f0;
+  color: #00a878;
+}
+
+.earning-stat-icon.orange {
+  background: #fff2e2;
+  color: #f59b38;
+}
+
+.earning-stat-icon.purple {
+  background: #f2eaff;
+  color: #9560e8;
+}
+
+.earning-stat-card h2 {
+  margin: 5px 0 0;
+  font-size: 22px;
+  overflow-wrap: anywhere;
+}
+
+.earnings-table-card {
+  background: white;
+  border: 1px solid #e9edf4;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.earnings-table-header h3 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.earning-controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.earning-search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #f4f6fa;
+  border-radius: 10px;
+  padding: 0 12px;
+  color: #8795ad;
+}
+
+.earning-search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 13px 0;
+  width: 180px;
+}
+
+.earning-controls select {
+  border: 1px solid #e4e9f1;
+  border-radius: 10px;
+  padding: 12px;
+  background: white;
+  color: #53627a;
+}
+
+.earning-table-wrapper {
+  overflow-x: auto;
+  margin-top: 25px;
+}
+
+.earning-table {
+  width: 100%;
+  min-width: 1050px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.earning-table th {
+  background: #f5f7fb;
+  color: #8795ad;
+  font-size: 11px;
+  padding: 15px 12px;
+  white-space: nowrap;
+}
+
+.earning-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 13px;
+  color: #53627a;
+  white-space: nowrap;
+}
+
+.earning-partner {
+  color: #263b5b !important;
+  font-weight: 700;
+}
+
+.earning-amount {
+  color: #00a878 !important;
+  font-weight: 700;
+}
+
+.earning-status {
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.earning-status.paid {
+  background: #e4f8f0;
+  color: #00a878;
+}
+
+.earning-status.pending {
+  background: #fff2df;
+  color: #e89126;
+}
+
+.earning-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mark-paid-btn {
+  border: none;
+  background: #e5f8f0;
+  color: #009d70;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.delete-earning-btn {
+  border: none;
+  background: #fff0f0;
+  color: #f06464;
+  padding: 9px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.no-earnings {
+  text-align: center;
+  padding: 30px !important;
+}
+
+.earning-note {
+  margin-top: 18px;
+  padding: 13px;
+  border-radius: 10px;
+  background: #f1f6ff;
+  color: #3478e5;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+}
+
+.earning-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: #101d3477;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  z-index: 1000;
+}
+
+.earning-modal {
+  background: white;
+  width: 100%;
+  max-width: 460px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  border-radius: 17px;
+}
+
+.earning-modal-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 22px;
+}
+
+.earning-modal-heading h2 {
+  margin: 0 0 7px;
+}
+
+.earning-modal-heading p {
+  color: #8795ad;
+  font-size: 13px;
+}
+
+.earning-modal-heading button {
+  border: none;
+  background: #f2f4f8;
+  border-radius: 8px;
+  padding: 7px;
+  cursor: pointer;
+}
+
+.earning-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.earning-modal label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.earning-modal input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e0e6ef;
+  border-radius: 9px;
+  padding: 13px;
+  outline-color: #3478e5;
+  margin-bottom: 10px;
+}
+
+.earning-preview {
+  background: #f1f6ff;
+  color: #53627a;
+  padding: 13px;
+  border-radius: 9px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.earning-preview strong {
+  color: #00a878;
+}
+
+.save-earning-btn {
+  width: 100%;
+  margin-top: 10px;
+}
+
+@media (max-width: 1100px) {
+  .earning-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .earnings-page {
+    padding: 18px 14px;
+  }
+
+  .earnings-heading h1 {
+    font-size: 23px;
+  }
+
+  .add-earning-btn {
+    width: 100%;
+  }
+
+  .earning-stats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .earnings-table-card {
+    padding: 15px;
+  }
+
+  .earning-controls,
+  .earning-search {
+    width: 100%;
+  }
+
+  .earning-search input {
+    width: 100%;
+  }
+
+  .earning-controls select {
+    width: 100%;
+  }
+}
+
+/* Payout batch panel buttons */
+.earnings-table-card td button,
+.earnings-table-card form button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+.earnings-table-card td button:hover:not(:disabled),
+.earnings-table-card form button:hover:not(:disabled) {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+.earnings-table-card td button:disabled,
+.earnings-table-card form button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.earnings-table-card form button[type="submit"] {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+.earnings-table-card form button[type="submit"]:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+.earnings-table-card form input,
+.earnings-table-card form select {
+  padding: 9px 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 13px;
+  background: #ffffff;
+}
+
+.add-earning-btn,
+.save-earning-btn {
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.22);
+  transition: all 0.16s ease;
+}
+
+.add-earning-btn:hover:not(:disabled),
+.save-earning-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.mark-paid-btn,
+.delete-earning-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: all 0.15s ease;
+}
+
+.mark-paid-btn:hover:not(:disabled) {
+  background: #d1fae5;
+}
+
+.delete-earning-btn:hover:not(:disabled) {
+  background: #fee2e2;
+}
+
+.earning-modal select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #e0e6ef;
+  border-radius: 9px;
+  padding: 12px 13px;
+  outline-color: #3478e5;
+  margin-bottom: 10px;
+  background: #ffffff;
+  font-size: 13px;
+}

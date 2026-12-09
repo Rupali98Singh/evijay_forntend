@@ -1,0 +1,339 @@
+
+body select.status-control {
+  min-height: 36px;
+  padding: 7px 30px 7px 12px;
+  border: 1px solid #d9e2ef;
+  border-radius: 20px;
+  background-color: #fff;
+  color: #475569;
+  font: 600 11px/1.2 Arial, sans-serif;
+  cursor: pointer;
+  transition: border-color .2s, box-shadow .2s, background-color .2s;
+}
+
+body select.status-control:hover:not(:disabled) {
+  border-color: #b9c9df;
+}
+
+body select.status-control:focus-visible {
+  outline: none;
+  border-color: #3478df;
+  box-shadow: 0 0 0 3px #3478df20;
+}
+
+body select.status-control:disabled {
+  cursor: wait;
+  opacity: .65;
+}
+
+body .support-modal form select.status-control {
+  min-height: 36px;
+  padding: 7px 30px 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+body select.status-control:focus-visible {
+  border-color: #3478df;
+}
+
+body select.status-control.active,
+body select.status-control.approved,
+body select.status-control.paid {
+  border-color: #bcebd9;
+  background-color: #e7f8f1;
+  color: #168363;
+}
+
+body select.status-control.pending,
+body select.status-control.paused {
+  border-color: #f0dfb8;
+  background-color: #fff6e6;
+  color: #9a6a13;
+}
+
+body select.status-control.suspended,
+body select.status-control.stopped,
+body select.status-control.rejected {
+  border-color: #f1caca;
+  background-color: #fff0ef;
+  color: #b94a48;
+}
+
+body select.status-control.inactive,
+body select.status-control.completed {
+  border-color: #dce3ed;
+  background-color: #f2f5f9;
+  color: #5c6b82;
+}
+
+body select.status-control.open,
+body select.status-control.in-progress {
+  border-color: #cbdcf5;
+  background-color: #eff5ff;
+  color: #3564a8;
+}
+
+body select.status-control.resolved {
+  border-color: #bcebd9;
+  background-color: #e7f8f1;
+  color: #168363;
+}
+
+body .client-modal-overlay,
+body .partner-modal-overlay,
+body .vehicle-modal-overlay,
+body .campaign-modal-overlay,
+body .assignment-modal-overlay,
+body .earning-modal-overlay,
+body .payment-modal-overlay,
+body .support-modal-overlay {
+  background: rgba(15, 23, 42, 0.62);
+  backdrop-filter: blur(5px);
+}
+
+body .client-modal,
+body .partner-modal,
+body .vehicle-modal,
+body .campaign-modal,
+body .assignment-modal,
+body .earning-modal,
+body .payment-modal,
+body .support-modal {
+  width: min(100%, 560px);
+  max-height: min(90vh, 860px);
+  overflow: auto;
+  padding: clamp(20px, 4vw, 28px);
+  border: 1px solid #e7edf6;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.24);
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+body .client-modal-heading,
+body .modal-heading,
+body .partner-modal-heading,
+body .vehicle-modal-heading,
+body .campaign-modal-heading,
+body .assignment-modal-heading,
+body .earning-modal-heading,
+body .payment-modal-heading,
+body .support-modal-heading {
+  position: sticky;
+  top: calc(-1 * clamp(20px, 4vw, 28px));
+  z-index: 1;
+  padding: 2px 0 14px;
+  border-bottom: 1px solid #edf1f7;
+  background: #fff;
+}
+
+body .client-modal-heading h2,
+body .modal-heading h2,
+body .partner-modal-heading h2,
+body .vehicle-modal-heading h2,
+body .campaign-modal-heading h2,
+body .assignment-modal-heading h2,
+body .earning-modal-heading h2,
+body .payment-modal-heading h2,
+body .support-modal-heading h2 {
+  color: #172b4d;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+body .client-modal-heading p,
+body .modal-heading p,
+body .partner-modal-heading p,
+body .vehicle-modal-heading p,
+body .campaign-modal-heading p,
+body .assignment-modal-heading p,
+body .earning-modal-heading p,
+body .payment-modal-heading p,
+body .support-modal-heading p {
+  color: #718099;
+  line-height: 1.5;
+}
+
+body .client-modal form input:not([type="checkbox"]):not([type="radio"]),
+body .client-modal form select,
+body .client-modal form textarea,
+body .partner-modal form input:not([type="checkbox"]):not([type="radio"]),
+body .partner-modal form select,
+body .partner-modal form textarea,
+body .vehicle-modal form input:not([type="checkbox"]):not([type="radio"]),
+body .vehicle-modal form select,
+body .vehicle-modal form textarea,
+body .campaign-modal form input:not([type="checkbox"]):not([type="radio"]),
+body .campaign-modal form select,
+body .campaign-modal form textarea,
+body .assignment-modal form input:not([type="checkbox"]):not([type="radio"]),
+body .assignment-modal form select,
+body .assignment-modal form textarea,
+body .earning-modal form input:not([type="checkbox"]):not([type="radio"]),
+body .earning-modal form select,
+body .earning-modal form textarea,
+body .payment-modal form input:not([type="checkbox"]):not([type="radio"]),
+body .payment-modal form select,
+body .payment-modal form textarea,
+body .support-modal form input:not([type="checkbox"]):not([type="radio"]),
+body .support-modal form select,
+body .support-modal form textarea {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #d9e2ef;
+  border-radius: 10px;
+  background-color: #fbfcfe;
+  color: #26364f;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.18s, box-shadow 0.18s, background-color 0.18s;
+}
+
+body .client-modal form input:focus,
+body .client-modal form select:focus,
+body .client-modal form textarea:focus,
+body .partner-modal form input:focus,
+body .partner-modal form select:focus,
+body .partner-modal form textarea:focus,
+body .vehicle-modal form input:focus,
+body .vehicle-modal form select:focus,
+body .vehicle-modal form textarea:focus,
+body .campaign-modal form input:focus,
+body .campaign-modal form select:focus,
+body .campaign-modal form textarea:focus,
+body .assignment-modal form input:focus,
+body .assignment-modal form select:focus,
+body .assignment-modal form textarea:focus,
+body .earning-modal form input:focus,
+body .earning-modal form select:focus,
+body .earning-modal form textarea:focus,
+body .payment-modal form input:focus,
+body .payment-modal form select:focus,
+body .payment-modal form textarea:focus,
+body .support-modal form input:focus,
+body .support-modal form select:focus,
+body .support-modal form textarea:focus {
+  outline: none;
+  border-color: #3478df;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(52, 120, 223, 0.14);
+}
+
+body .client-modal form label,
+body .partner-modal form label,
+body .vehicle-modal form label,
+body .campaign-modal form label,
+body .assignment-modal form label,
+body .earning-modal form label,
+body .payment-modal form label,
+body .support-modal form label {
+  color: #34445e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+body .modal-actions button,
+body .partner-modal-actions button,
+body .payment-modal-actions button,
+body .support-modal-actions button {
+  min-height: 44px;
+  padding: 0 17px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: transform 0.18s, box-shadow 0.18s, background-color 0.18s;
+}
+
+body .save-client-btn,
+body .partner-save,
+body .save-vehicle-btn,
+body .save-campaign-btn,
+body .save-assignment-btn,
+body .save-earning-btn,
+body .payment-submit-btn,
+body .support-submit-btn {
+  min-height: 46px;
+  border: 0;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #3478df, #245fc0);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 7px 16px rgba(52, 120, 223, 0.2);
+}
+
+body .save-client-btn:hover,
+body .partner-save:hover,
+body .save-vehicle-btn:hover,
+body .save-campaign-btn:hover,
+body .save-assignment-btn:hover,
+body .save-earning-btn:hover,
+body .payment-submit-btn:hover,
+body .support-submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(52, 120, 223, 0.26);
+}
+
+body .cancel-btn,
+body .partner-cancel,
+body .payment-cancel-btn,
+body .support-cancel-btn {
+  border: 1px solid #e1e7f0;
+  background: #f5f7fb;
+  color: #53617a;
+}
+
+@media (max-width: 600px) {
+  body .client-modal-overlay,
+  body .partner-modal-overlay,
+  body .vehicle-modal-overlay,
+  body .campaign-modal-overlay,
+  body .assignment-modal-overlay,
+  body .earning-modal-overlay,
+  body .payment-modal-overlay,
+  body .support-modal-overlay {
+    display: grid;
+    place-items: end center;
+    padding: 10px 10px max(10px, env(safe-area-inset-bottom, 0px));
+  }
+
+  body .client-modal,
+  body .partner-modal,
+  body .vehicle-modal,
+  body .campaign-modal,
+  body .assignment-modal,
+  body .earning-modal,
+  body .payment-modal,
+  body .support-modal {
+    width: 100%;
+    max-height: min(92dvh, 860px);
+    padding: 21px 17px;
+    border-radius: 20px 20px 14px 14px;
+  }
+
+  body .modal-actions,
+  body .partner-modal-actions,
+  body .payment-modal-actions,
+  body .support-modal-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  body .modal-actions button,
+  body .partner-modal-actions button,
+  body .payment-modal-actions button,
+  body .support-modal-actions button {
+    justify-content: center;
+    width: 100%;
+  }
+
+  body .campaign-date-fields,
+  body .assignment-date-fields,
+  body .client-modal .client-user-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,364 @@
+.ad-requests-page {
+  display: grid;
+  gap: 20px;
+  color: #172033;
+}
+
+.ad-requests-heading,
+.ad-requests-toolbar,
+.ad-requests-guide,
+.ad-requests-filters,
+.ad-requests-stats,
+.ad-request-actions,
+.ad-request-modal header,
+.ad-request-modal-actions {
+  display: flex;
+  align-items: center;
+}
+
+.ad-requests-heading,
+.ad-requests-toolbar {
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ad-requests-eyebrow {
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.ad-requests-heading h1 {
+  margin: 5px 0 4px;
+  font-size: 27px;
+}
+
+.ad-requests-heading p,
+.ad-requests-toolbar p {
+  margin: 0;
+  color: #718096;
+  font-size: 13px;
+}
+
+.ad-requests-refresh,
+.ad-requests-guide a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  padding: 10px 14px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.ad-requests-guide {
+  gap: 12px;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+  background: #eff6ff;
+  padding: 14px 16px;
+  color: #1e40af;
+}
+
+.ad-requests-guide > svg {
+  flex: 0 0 auto;
+}
+
+.ad-requests-guide p {
+  flex: 1;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ad-requests-guide a {
+  flex: 0 0 auto;
+  padding: 8px 11px;
+  font-size: 12px;
+}
+
+.ad-requests-alert {
+  border-radius: 9px;
+  padding: 10px 13px;
+  font-size: 13px;
+}
+
+.ad-requests-alert.error {
+  background: #fff1f2;
+  color: #be123c;
+}
+
+.ad-requests-alert.success {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.ad-requests-stats {
+  gap: 14px;
+}
+
+.ad-requests-stats article {
+  display: grid;
+  grid-template-columns: 24px 1fr auto;
+  align-items: center;
+  gap: 9px;
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  background: #fff;
+  padding: 15px;
+}
+
+.ad-requests-stats article:nth-child(1) svg { color: #d97706; }
+.ad-requests-stats article:nth-child(2) svg { color: #059669; }
+.ad-requests-stats article:nth-child(3) svg { color: #e11d48; }
+.ad-requests-stats span { color: #64748b; font-size: 13px; }
+.ad-requests-stats strong { font-size: 20px; }
+
+.ad-requests-card {
+  overflow: hidden;
+  border: 1px solid #e8edf4;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.ad-requests-toolbar {
+  padding: 18px;
+}
+
+.ad-requests-toolbar h2 {
+  margin: 0 0 5px;
+  font-size: 17px;
+}
+
+.ad-requests-filters {
+  gap: 9px;
+}
+
+.ad-requests-filters input,
+.ad-requests-filters select {
+  min-height: 38px;
+  border: 1px solid #dbe2ec;
+  border-radius: 8px;
+  background: #fff;
+  padding: 0 11px;
+  color: #334155;
+  font: inherit;
+  font-size: 13px;
+}
+
+.ad-requests-filters input {
+  width: 230px;
+}
+
+.ad-requests-table-wrap {
+  overflow-x: auto;
+}
+
+.ad-requests-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+.ad-requests-table th {
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ad-requests-table th,
+.ad-requests-table td {
+  border-top: 1px solid #edf1f6;
+  padding: 12px 14px;
+  vertical-align: middle;
+}
+
+.ad-requests-table td:first-child strong,
+.ad-requests-table td:first-child span,
+.ad-requests-table td:nth-child(5) small {
+  display: block;
+}
+
+.ad-requests-table td:first-child span,
+.ad-requests-table td:nth-child(5) small {
+  margin-top: 4px;
+  color: #718096;
+  font-size: 12px;
+}
+
+.ad-request-status {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.ad-request-status.pending { background: #fff7ed; color: #c2410c; }
+.ad-request-status.approved { background: #ecfdf5; color: #047857; }
+.ad-request-status.rejected { background: #fff1f2; color: #be123c; }
+
+.ad-request-actions {
+  gap: 7px;
+}
+
+.ad-request-actions button,
+.ad-request-modal-actions button {
+  border: 0;
+  border-radius: 7px;
+  background: #059669;
+  color: #fff;
+  padding: 8px 10px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ad-request-actions button.reject,
+.ad-request-modal-actions button.reject {
+  background: #e11d48;
+}
+
+.ad-requests-empty {
+  padding: 32px !important;
+  color: #718096;
+  text-align: center;
+}
+
+.ad-request-modal-overlay {
+  position: fixed;
+  z-index: 1200;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(15, 23, 42, 0.55);
+  padding: 18px;
+}
+
+.ad-request-modal {
+  width: min(100%, 470px);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.25);
+  padding: 20px;
+}
+
+.ad-request-modal header {
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.ad-request-modal h2 {
+  margin: 0 0 4px;
+  font-size: 19px;
+}
+
+.ad-request-modal header p,
+.ad-request-modal-hint {
+  margin: 0;
+  color: #718096;
+  font-size: 12px;
+}
+
+.ad-request-close {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 8px;
+  background: #f1f5f9;
+  cursor: pointer;
+}
+
+.ad-request-modal label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.ad-request-modal textarea {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  border: 1px solid #dbe2ec;
+  border-radius: 9px;
+  padding: 11px;
+  font: inherit;
+  font-size: 13px;
+}
+
+.ad-request-modal .ad-requests-alert {
+  margin: 9px 0 0;
+}
+
+.ad-request-modal-hint {
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.ad-request-modal-actions {
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.ad-request-modal-actions button {
+  padding: 9px 13px;
+}
+
+.ad-request-modal-actions button:first-child {
+  background: #eef2f7;
+  color: #334155;
+}
+
+.ad-request-modal-actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 760px) {
+  .ad-requests-heading,
+  .ad-requests-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ad-requests-guide {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .ad-requests-guide a {
+    margin-left: 30px;
+  }
+
+  .ad-requests-stats {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ad-requests-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ad-requests-filters input {
+    width: auto;
+  }
+}
